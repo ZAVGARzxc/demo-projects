@@ -5,8 +5,8 @@
 }
 
 body {
-  background-color: #09090b;
-  color: #f4f4f5;
+  background-color: #080808;
+  color: #f5f5f5;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   display: flex;
   justify-content: center;
@@ -16,10 +16,10 @@ body {
 .card {
   width: 100%;
   max-width: 440px;
-  background-color: #121215;
+  background-color: #111111;
   padding: 24px 16px 32px;
-  border-left: 1px solid #27272a;
-  border-right: 1px solid #27272a;
+  border-left: 1px solid #222222;
+  border-right: 1px solid #222222;
 }
 
 /* Шапка */
@@ -31,53 +31,39 @@ body {
 .logo {
   width: 76px;
   height: 76px;
-  margin: 0 auto 12px;
-  background: linear-gradient(145deg, #1f1f23, #141417);
-  border: 2px solid #e11d48;
+  margin: 0 auto 14px;
+  background-color: #1a1a1a;
+  border: 1px solid #444444;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 32px;
-  overflow: hidden;
-  box-shadow: 0 0 20px rgba(225, 29, 72, 0.2);
-}
-
-.logo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
 }
 
 .badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background-color: rgba(225, 29, 72, 0.12);
-  color: #fb7185;
-  font-size: 12px;
+  display: inline-block;
+  border: 1px solid #3a3a3a;
+  background-color: #191919;
+  color: #d4d4d4;
+  font-size: 11px;
   font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
   padding: 5px 12px;
   border-radius: 20px;
-  margin-bottom: 10px;
-}
-
-.dot {
-  width: 7px;
-  height: 7px;
-  background-color: #e11d48;
-  border-radius: 50%;
+  margin-bottom: 12px;
 }
 
 h1 {
   font-size: 24px;
   font-weight: 800;
-  letter-spacing: 1.5px;
+  letter-spacing: 2px;
   margin-bottom: 8px;
 }
 
 .subtitle {
-  color: #a1a1aa;
+  color: #8e8e8e;
   font-size: 14px;
   line-height: 1.45;
 }
@@ -94,77 +80,76 @@ h1 {
   display: block;
   width: 100%;
   padding: 15px;
-  border-radius: 12px;
+  border-radius: 10px;
   text-align: center;
   text-decoration: none;
   font-weight: 700;
-  font-size: 15px;
+  font-size: 14px;
+  letter-spacing: 0.4px;
   transition: transform 0.1s ease, opacity 0.2s ease;
 }
 
 .btn:active {
   transform: scale(0.98);
-  opacity: 0.9;
+  opacity: 0.85;
 }
 
-.btn-crimson {
-  background-color: #e11d48;
-  color: #ffffff;
-  box-shadow: 0 4px 14px rgba(225, 29, 72, 0.35);
+.btn-white {
+  background-color: #ffffff;
+  color: #000000;
 }
 
 .btn-dark {
-  background-color: #1c1c21;
-  color: #f4f4f5;
-  border: 1px solid #2e2e34;
+  background-color: #1c1c1c;
+  color: #ffffff;
+  border: 1px solid #303030;
 }
 
-/* Карточки-секции */
+/* Секции */
 .box {
-  background-color: #18181c;
-  border: 1px solid #27272a;
-  border-radius: 16px;
+  background-color: #181818;
+  border: 1px solid #262626;
+  border-radius: 14px;
   padding: 16px;
   margin-bottom: 16px;
 }
 
 h2 {
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
   margin-bottom: 14px;
-  letter-spacing: 0.3px;
+  color: #e5e5e5;
 }
 
-/* Галерея работ 2x2 */
-.gallery-grid {
+/* Сетка стилей работы 2x2 */
+.styles-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10px;
 }
 
-.work-item {
-  background-color: #202026;
-  border: 1px solid #2e2e36;
-  border-radius: 12px;
-  padding: 10px;
+.style-card {
+  background-color: #111111;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 12px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  min-height: 110px;
+  gap: 6px;
 }
 
-.work-placeholder {
+.style-card strong {
   font-size: 13px;
-  font-weight: 600;
-  color: #e4e4e7;
+  color: #ffffff;
   line-height: 1.3;
 }
 
-.work-item span {
-  font-size: 12px;
-  font-weight: 700;
-  color: #fb7185;
-  margin-top: 8px;
+.style-card span {
+  font-size: 11px;
+  color: #888888;
+  line-height: 1.35;
 }
 
 /* Прайс */
@@ -178,8 +163,9 @@ h2 {
   align-items: center;
   gap: 12px;
   padding: 10px 0;
-  border-bottom: 1px solid #27272a;
+  border-bottom: 1px solid #242424;
   font-size: 14px;
+  color: #cccccc;
 }
 
 .price-list li:last-child {
@@ -188,14 +174,8 @@ h2 {
 }
 
 .price-list strong {
-  color: #fb7185;
+  color: #ffffff;
   white-space: nowrap;
-}
-
-.note {
-  margin-top: 10px;
-  font-size: 11px;
-  color: #71717a;
 }
 
 /* Преимущества */
@@ -207,12 +187,13 @@ h2 {
 }
 
 .feature-card {
-  background-color: #18181c;
-  border: 1px solid #27272a;
-  border-radius: 14px;
+  background-color: #181818;
+  border: 1px solid #262626;
+  border-radius: 12px;
   padding: 14px 12px;
   font-size: 13px;
   line-height: 1.35;
+  color: #cccccc;
 }
 
 .feature-card span {
@@ -225,23 +206,22 @@ h2 {
 .address {
   font-size: 14px;
   line-height: 1.5;
-  margin-bottom: 14px;
 }
 
 .address span {
-  color: #a1a1aa;
+  color: #888888;
   font-size: 13px;
 }
 
-/* Подвал для портфолио */
+/* Подвал */
 .footer {
   margin-top: 24px;
   padding: 14px;
   text-align: center;
   font-size: 12px;
-  color: #a1a1aa;
-  background-color: rgba(225, 29, 72, 0.06);
-  border: 1px dashed rgba(225, 29, 72, 0.35);
+  color: #888888;
+  background-color: #161616;
+  border: 1px dashed #383838;
   border-radius: 12px;
   line-height: 1.5;
 }
@@ -255,7 +235,7 @@ h2 {
   padding: 10px 18px;
   background-color: #00aaff;
   color: #ffffff;
-  border-radius: 10px;
+  border-radius: 8px;
   font-size: 13px;
   font-weight: 700;
   text-decoration: none;
