@@ -1,0 +1,263 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0d0a08;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  background-color: #171310;
+  padding: 24px 16px 32px;
+  border-left: 1px solid #2b221c;
+  border-right: 1px solid #2b221c;
+}
+
+/* Шапка */
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.logo {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 12px;
+  background-color: #241b15;
+  border: 2px solid #ff6b00;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(255, 107, 0, 0.14);
+  color: #ff9447;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: #ff6b00;
+  border-radius: 50%;
+}
+
+h1 {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #b0a399;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* Кнопки */
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+.btn:active {
+  transform: scale(0.98);
+  opacity: 0.9;
+}
+
+.btn-orange {
+  background-color: #ff6b00;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(255, 107, 0, 0.35);
+}
+
+.btn-dark {
+  background-color: #241d18;
+  color: #ffffff;
+  border: 1px solid #382d25;
+}
+
+/* Блоки */
+.box {
+  background-color: #1f1915;
+  border: 1px solid #302620;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+/* Вкладки категорий */
+.tabs {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  margin-bottom: 14px;
+  padding-bottom: 4px;
+}
+
+.tab-btn {
+  background-color: #14100d;
+  color: #b0a399;
+  border: 1px solid #302620;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tab-btn.active {
+  background-color: #ff6b00;
+  color: #ffffff;
+  border-color: #ff6b00;
+}
+
+/* Позиции меню */
+.menu-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #2c231d;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.item-info strong {
+  display: block;
+  font-size: 14px;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.item-info p {
+  font-size: 12px;
+  color: #9e9086;
+  line-height: 1.35;
+}
+
+.item-price {
+  font-size: 15px;
+  font-weight: 800;
+  color: #ff852e;
+  white-space: nowrap;
+}
+
+/* Преимущества */
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.feature-card {
+  background-color: #1f1915;
+  border: 1px solid #302620;
+  border-radius: 14px;
+  padding: 14px 12px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.feature-card span {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+/* Адрес */
+.address {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.address span {
+  color: #9e9086;
+  font-size: 13px;
+}
+
+.phone {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ff852e;
+}
+
+/* Подвал */
+.footer {
+  margin-top: 24px;
+  padding: 14px;
+  text-align: center;
+  font-size: 12px;
+  color: #9e9086;
+  background-color: rgba(255, 107, 0, 0.07);
+  border: 1px dashed rgba(255, 107, 0, 0.35);
+  border-radius: 12px;
+  line-height: 1.5;
+}
+
+.footer p {
+  margin-bottom: 10px;
+}
+
+.btn-avito {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #00aaff;
+  color: #ffffff;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}

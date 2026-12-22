@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ШАУРМА №1 — Стритфуд в Белой Калитве</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card">
+    <!-- Шапка -->
+    <header class="header">
+      <div class="logo">🌯</div>
+      <div class="badge">
+        <span class="dot"></span> Готовим с 09:00 до 23:00 • Свежее мясо
+      </div>
+      <h1>ШАУРМА & ГРИЛЬ №1</h1>
+      <p class="subtitle">Сочная шаурма на углях, бургеры и горячие закуски. Предзаказ по телефону — забирайте без очереди!</p>
+    </header>
+
+    <!-- Главные кнопки -->
+    <div class="actions">
+      <a href="tel:+79991234567" class="btn btn-orange">🔥 Заказать по телефону</a>
+      <a href="https://yandex.ru" target="_blank" class="btn btn-dark">📍 Как нас найти</a>
+    </div>
+
+    <!-- Меню с фильтром -->
+    <section class="box">
+      <h2>🌯 Наше меню</h2>
+
+      <div class="tabs" id="menuTabs">
+        <button type="button" class="tab-btn active" data-cat="all">Всё</button>
+        <button type="button" class="tab-btn" data-cat="shaurma">Шаурма</button>
+        <button type="button" class="tab-btn" data-cat="burgers">Бургеры</button>
+        <button type="button" class="tab-btn" data-cat="drinks">Напитки</button>
+      </div>
+
+      <div class="menu-list" id="menuList">
+        <div class="menu-item" data-cat="shaurma">
+          <div class="item-info">
+            <strong>Классическая с курицей</strong>
+            <p>Курица на углях, свежие овощи, фирменный чесночный соус, 420 г</p>
+          </div>
+          <span class="item-price">240 ₽</span>
+        </div>
+
+        <div class="menu-item" data-cat="shaurma">
+          <div class="item-info">
+            <strong>Сырная XXL</strong>
+            <p>Двойной сыр чеддер, куриное филе, халапеньо, сырный соус, 520 г</p>
+          </div>
+          <span class="item-price">310 ₽</span>
+        </div>
+
+        <div class="menu-item" data-cat="shaurma">
+          <div class="item-info">
+            <strong>Фирменная со свининой</strong>
+            <p>Сочная шея на мангале, маринованный лук, томаты, соус барбекю, 450 г</p>
+          </div>
+          <span class="item-price">290 ₽</span>
+        </div>
+
+        <div class="menu-item" data-cat="burgers">
+          <div class="item-info">
+            <strong>Бургер «Двойной удар»</strong>
+            <p>Две говяжьи котлеты, бекон, чеддер, маринованные огурчики, 380 г</p>
+          </div>
+          <span class="item-price">350 ₽</span>
+        </div>
+
+        <div class="menu-item" data-cat="burgers">
+          <div class="item-info">
+            <strong>Картофель фри + соус</strong>
+            <p>Хрустящий золотистый картофель с соусом на выбор, 150 г</p>
+          </div>
+          <span class="item-price">140 ₽</span>
+        </div>
+
+        <div class="menu-item" data-cat="drinks">
+          <div class="item-info">
+            <strong>Морс ягодный домашний</strong>
+            <p>Охлаждённый клюквенно-брусничный морс, 0.5 л</p>
+          </div>
+          <span class="item-price">110 ₽</span>
+        </div>
+
+        <div class="menu-item" data-cat="drinks">
+          <div class="item-info">
+            <strong>Кофе с собой (Американо / Капучино)</strong>
+            <p>Свежемолотая арабика, 300 мл</p>
+          </div>
+          <span class="item-price">130 ₽</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features">
+      <div class="feature-card">
+        <span>⏱️</span>
+        <p>Готовим за 7–10 минут при вас</p>
+      </div>
+      <div class="feature-card">
+        <span>🥩</span>
+        <p>Только охлаждённое мясо и свежие овощи</p>
+      </div>
+      <div class="feature-card">
+        <span>💳</span>
+        <p>Оплата картой, СБП или наличными</p>
+      </div>
+      <div class="feature-card">
+        <span>🎁</span>
+        <p>Каждая 6-я шаурма в подарок</p>
+      </div>
+    </section>
+
+    <!-- Адрес -->
+    <section class="box">
+      <h2>📍 Где забрать заказ</h2>
+      <p class="address">
+        г. Белая Калитва, ул. Российская, д. 12<br>
+        <span>Рядом с центральной остановкой</span>
+      </p>
+      <p class="phone">+7 (999) 123-45-67</p>
+    </section>
+
+    <!-- Плашка для портфолио -->
+    <footer class="footer">
+      <p>Демо-сайт для портфолио. Нужен такой же сайт для кафе или доставки?</p>
+      <a href="https://avito.ru" target="_blank" class="btn-avito">
+        Написать на Авито →
+      </a>
+    </footer>
+  </main>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab-btn');
+    const items = document.querySelectorAll('.menu-item');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelector('.tab-btn.active').classList.remove('active');
+        tab.classList.add('active');
+
+        const category = tab.dataset.cat;
+        items.forEach(item => {
+          if (category === 'all' || item.dataset.cat === category) {
+            item.style.display = 'flex';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
